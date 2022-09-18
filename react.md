@@ -1,3 +1,5 @@
+tsx or jsx?
+
 *** JSX - .jsx filename to allow for html-like syntax but must be self-closing - end in />**
 
 > `<img src="" />`
